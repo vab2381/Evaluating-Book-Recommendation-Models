@@ -37,7 +37,7 @@ The evaluation concerns readers with history and books in the training catalog. 
 
 ## Project materials
 
-- [Analysis notebook](book_recommender_benchmark_EN.ipynb)
+- [English notebook overview](book_recommender_benchmark_EN.ipynb)
 
 
 Place the input files in the local `data/` directory before rerunning.
