@@ -1,6 +1,6 @@
 # Which Book Recommender Works Best?
 
-[Русская версия](README_RU.md) · [**Open the notebook**](book_recommender_benchmark_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](book_recommender_benchmark_RU.ipynb) · [English notebook overview](book_recommender_benchmark_EN.ipynb)
 
 ## Business objective
 
