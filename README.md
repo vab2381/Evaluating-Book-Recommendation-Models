@@ -1,6 +1,6 @@
-# Book Recommender Benchmark
+# Which Book Recommender Works Best?
 
-[Русская версия](README_RU.md)
+[Русская версия](README_RU.md) · [**Open the notebook**](book_recommender_benchmark_EN.ipynb)
 
 ## Business objective
 
@@ -16,6 +16,8 @@ The project produces a personalized list of ten books the user has not previousl
 | Content-based similarity | 0.0394 |
 | ALS | 0.1859 |
 | Item-based collaborative filtering | **0.2208** |
+
+The notebooks include original saved results. Selected outputs that expose individual records or private environment details are omitted.
 
 ## Data and evaluation design
 
@@ -37,6 +39,5 @@ The evaluation concerns readers with history and books in the training catalog. 
 
 - [Analysis notebook](book_recommender_benchmark_EN.ipynb)
 
-Public notebooks contain the calculation code. Summary results are reported above. Saved outputs and attachments are omitted from these copies.
 
 Place the input files in the local `data/` directory before rerunning.
